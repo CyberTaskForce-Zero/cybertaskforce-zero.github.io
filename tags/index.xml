@@ -7,7 +7,27 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2021-2024 CyberTaskForce Zero</copyright>
-    <lastBuildDate>Sun, 07 Jul 2024 18:09:00 +0200</lastBuildDate><atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 04 Dec 2026 00:57:31 +0100</lastBuildDate><atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Web</title>
+      <link>/tags/web/</link>
+      <pubDate>Fri, 04 Dec 2026 00:57:31 +0100</pubDate>
+      
+      <guid>/tags/web/</guid>
+      <description></description>
+      <content></content>
+    </item>
+    
+    <item>
+      <title>Xss</title>
+      <link>/tags/xss/</link>
+      <pubDate>Fri, 04 Dec 2026 00:57:31 +0100</pubDate>
+      
+      <guid>/tags/xss/</guid>
+      <description></description>
+      <content></content>
+    </item>
+    
     <item>
       <title>Pwn</title>
       <link>/tags/pwn/</link>
